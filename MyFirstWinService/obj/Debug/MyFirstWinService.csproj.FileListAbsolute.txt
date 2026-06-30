@@ -1,0 +1,7 @@
+C:\Users\benm2\Desktop\VS_Projects\MyFirstWinService\MyFirstWinService\obj\Debug\MyFirstWinService.csproj.AssemblyReference.cache
+C:\Users\benm2\Desktop\VS_Projects\MyFirstWinService\MyFirstWinService\obj\Debug\MyFirstWinService.csproj.CoreCompileInputs.cache
+C:\Users\benm2\Desktop\VS_Projects\MyFirstWinService\MyFirstWinService\bin\Debug\MyFirstWinService.exe.config
+C:\Users\benm2\Desktop\VS_Projects\MyFirstWinService\MyFirstWinService\bin\Debug\MyFirstWinService.exe
+C:\Users\benm2\Desktop\VS_Projects\MyFirstWinService\MyFirstWinService\bin\Debug\MyFirstWinService.pdb
+C:\Users\benm2\Desktop\VS_Projects\MyFirstWinService\MyFirstWinService\obj\Debug\MyFirstWinService.exe
+C:\Users\benm2\Desktop\VS_Projects\MyFirstWinService\MyFirstWinService\obj\Debug\MyFirstWinService.pdb
